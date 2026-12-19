@@ -5,8 +5,6 @@
 
 💞️ I’m looking to collaborate on: Open-source projects related to tourism tech and creative web interfaces.
 
-📫 How to reach me: You can find me on X (Twitter) @dev_lmt.
-
 😄 Pronouns: She/Her.
 
 ⚡ Fun fact: I love turning complex lines of code into beautiful visual journeys—just like a digital trek through the mountains of Tabuk!
